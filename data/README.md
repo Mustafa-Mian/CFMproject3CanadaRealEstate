@@ -16,7 +16,7 @@ code, not here.
 | `statcan_avg_weekly_earnings_monthly.csv` | Statistics Canada 14-10-0223-01 (SEPH) | Average weekly earnings incl. overtime: all industries, and mining/oil and gas | Monthly, **seasonally adjusted** | 2001-01 → 2026-09; Canada, ON, AB, BC, QC |
 | `crea_mls_hpi_monthly.csv` | CREA MLS Home Price Index (public zip) | HPI (Jan 2005 = 100) and benchmark price ($) by property type | Monthly, NSA and SA versions | 2005-01 → 2026-10; national aggregate, Greater Toronto, Calgary, Greater Vancouver, Montréal CMA |
 | `fred_wti_monthly.csv` | FRED, MCOILWTICO | WTI crude oil spot price, US$/barrel | Monthly | 1999-01 → 2026-10 |
-| `teranet/` | Teranet–National Bank HPI | Added by hand; see `teranet/README.md` | Monthly | |
+| `teranet/House_Price_Index.csv` | Teranet–National Bank HPI (downloaded by hand; see `teranet/README.md`) | Repeat-sales index (Jun 2005 = 100), NSA and SA, plus sales-pair counts: C11 composite and 11 cities | Monthly | C11 1999-02 → 2026-10; cities from 1990 or 1998–99 |
 
 ## Things to handle in the analysis
 
