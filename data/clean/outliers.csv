@@ -1,0 +1,155 @@
+month,series,value,robust_z,in_sample,type,explanation,sales_pairs_vs_median
+2001-02,tsx_tr,-0.13231,-4.22,False,event,Tech crash / 9-11,
+2008-09,tsx_tr,-0.14412,-4.57,True,event,Global financial crisis and rebound,
+2008-10,tsx_tr,-0.16666,-5.23,True,event,Global financial crisis and rebound,
+2020-03,tsx_tr,-0.17468,-5.47,True,event,COVID-19 crash and vaccine rally,
+2004-04,reit_tr,-0.12079,-4.01,False,event,April 2004 bond selloff (rate-sensitive REITs),
+2008-10,reit_tr,-0.2168,-6.94,True,event,Global financial crisis and rebound,
+2009-05,reit_tr,0.14897,4.2,True,event,Global financial crisis and rebound,
+2020-03,reit_tr,-0.27264,-8.63,True,event,COVID-19 crash and vaccine rally,
+2020-11,reit_tr,0.17778,5.07,True,event,COVID-19 crash and vaccine rally,
+2008-09,xic_tr,-0.13205,-4.24,True,event,Global financial crisis and rebound,
+2008-10,xic_tr,-0.17157,-5.4,True,event,Global financial crisis and rebound,
+2020-03,xic_tr,-0.17732,-5.57,True,event,COVID-19 crash and vaccine rally,
+2004-04,xre_tr,-0.12288,-4.27,False,event,April 2004 bond selloff (rate-sensitive REITs),
+2008-10,xre_tr,-0.22656,-7.56,True,event,Global financial crisis and rebound,
+2009-05,xre_tr,0.14304,4.2,True,event,Global financial crisis and rebound,
+2020-03,xre_tr,-0.27136,-8.99,True,event,COVID-19 crash and vaccine rally,
+2020-11,xre_tr,0.17212,5.12,True,event,COVID-19 crash and vaccine rally,
+2020-03,wti_ret,-0.42204,-5.5,True,event,COVID-19 crash and vaccine rally,
+2020-04,wti_ret,-0.43341,-5.64,True,event,COVID-19 crash and vaccine rally,
+2020-05,wti_ret,0.72568,8.88,True,event,COVID-19 crash and vaccine rally,
+2020-06,wti_ret,0.34139,4.06,True,event,COVID-19 crash and vaccine rally,
+2026-03,wti_ret,0.41652,5.0,True,persistent,no reversal; real price move (not a data error),
+2021-02,crea_agg_nsa,0.04847,4.64,True,event,Pandemic housing boom,
+2022-01,crea_agg_nsa,0.05745,5.56,True,event,Pandemic housing boom,
+2022-02,crea_agg_nsa,0.0511,4.91,True,event,Pandemic housing boom,
+2022-07,crea_agg_nsa,-0.03651,-4.06,True,event,2022 rate-hike cycle,
+2022-01,crea_agg_sa,0.04631,5.42,True,event,Pandemic housing boom,
+2022-06,crea_agg_sa,-0.0269,-4.04,True,event,2022 rate-hike cycle,
+2006-01,crea_cal_nsa,0.04174,4.12,True,event,Alberta oil-boom house price surge,
+2006-02,crea_cal_nsa,0.0576,5.78,True,event,Alberta oil-boom house price surge,
+2006-03,crea_cal_nsa,0.06156,6.2,True,event,Alberta oil-boom house price surge,
+2006-04,crea_cal_nsa,0.06171,6.21,True,event,Alberta oil-boom house price surge,
+2006-05,crea_cal_nsa,0.06583,6.64,True,event,Alberta oil-boom house price surge,
+2006-06,crea_cal_nsa,0.05059,5.05,True,event,Alberta oil-boom house price surge,
+2022-02,crea_cal_nsa,0.05779,5.8,True,event,Pandemic housing boom,
+2005-10,crea_cal_sa,0.02972,4.14,True,event,Alberta oil-boom house price surge,
+2005-11,crea_cal_sa,0.03445,4.85,True,event,Alberta oil-boom house price surge,
+2005-12,crea_cal_sa,0.0306,4.27,True,event,Alberta oil-boom house price surge,
+2006-01,crea_cal_sa,0.04367,6.22,True,event,Alberta oil-boom house price surge,
+2006-02,crea_cal_sa,0.04184,5.95,True,event,Alberta oil-boom house price surge,
+2006-03,crea_cal_sa,0.04177,5.94,True,event,Alberta oil-boom house price surge,
+2006-04,crea_cal_sa,0.04703,6.72,True,event,Alberta oil-boom house price surge,
+2006-05,crea_cal_sa,0.05007,7.17,True,event,Alberta oil-boom house price surge,
+2006-06,crea_cal_sa,0.04839,6.92,True,event,Alberta oil-boom house price surge,
+2006-07,crea_cal_sa,0.03478,4.9,True,event,Alberta oil-boom house price surge,
+2022-02,crea_cal_sa,0.04432,6.32,True,event,Pandemic housing boom,
+2021-02,crea_mtl_nsa,0.03903,4.51,True,event,Pandemic housing boom,
+2021-03,crea_mtl_nsa,0.04793,5.65,True,event,Pandemic housing boom,
+2022-01,crea_mtl_nsa,0.05153,6.11,True,event,Pandemic housing boom,
+2020-07,crea_mtl_sa,0.02896,5.04,True,event,COVID-19 crash and vaccine rally,
+2021-02,crea_mtl_sa,0.02676,4.6,True,event,Pandemic housing boom,
+2021-03,crea_mtl_sa,0.04257,7.79,True,event,Pandemic housing boom,
+2022-01,crea_mtl_sa,0.03934,7.14,True,event,Pandemic housing boom,
+2022-07,crea_mtl_sa,-0.01735,-4.31,True,event,2022 rate-hike cycle,
+2022-09,crea_mtl_sa,-0.0179,-4.42,True,event,2022 rate-hike cycle,
+2017-02,crea_tor_nsa,0.05914,5.16,True,event,Toronto 2017 peak and Ontario Fair Housing Plan,
+2017-03,crea_tor_nsa,0.05545,4.82,True,event,Toronto 2017 peak and Ontario Fair Housing Plan,
+2022-01,crea_tor_nsa,0.06591,5.8,True,event,Pandemic housing boom,
+2022-02,crea_tor_nsa,0.05456,4.73,True,event,Pandemic housing boom,
+2022-06,crea_tor_nsa,-0.04155,-4.28,True,event,2022 rate-hike cycle,
+2022-07,crea_tor_nsa,-0.0417,-4.29,True,event,2022 rate-hike cycle,
+2017-02,crea_tor_sa,0.04313,4.73,True,event,Toronto 2017 peak and Ontario Fair Housing Plan,
+2017-03,crea_tor_sa,0.04576,5.05,True,event,Toronto 2017 peak and Ontario Fair Housing Plan,
+2022-01,crea_tor_sa,0.04644,5.14,True,event,Pandemic housing boom,
+2022-05,crea_tor_sa,-0.03088,-4.47,True,event,2022 rate-hike cycle,
+2022-06,crea_tor_sa,-0.02751,-4.05,True,event,2022 rate-hike cycle,
+2022-07,crea_tor_sa,-0.02744,-4.04,True,event,2022 rate-hike cycle,
+2022-09,ter_c11_nsa,-0.03012,-4.06,True,event,2022 rate-hike cycle,1.1
+2006-07,ter_c11_sa,0.02959,4.23,True,persistent,no reversal; real price move (not a data error),1.12
+2013-02,ter_vic_nsa,-0.08058,-4.69,True,persistent,no reversal; real price move (not a data error),0.38
+2022-09,ter_vic_nsa,-0.06859,-4.03,True,event,2022 rate-hike cycle,0.95
+2006-03,ter_vic_sa,0.0707,4.19,True,persistent,no reversal; real price move (not a data error),0.97
+2013-02,ter_vic_sa,-0.07654,-5.16,True,persistent,no reversal; real price move (not a data error),0.38
+1990-12,ter_van_nsa,0.09135,7.39,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.7
+1991-01,ter_van_nsa,-0.10211,-8.96,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.24
+2006-07,ter_van_nsa,0.07794,6.26,True,persistent,no reversal; real price move (not a data error),1.41
+2008-12,ter_van_nsa,-0.04591,-4.21,True,event,Global financial crisis and rebound,0.36
+1990-12,ter_van_sa,0.08892,7.64,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.7
+1991-01,ter_van_sa,-0.10008,-9.28,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.24
+2006-07,ter_van_sa,0.06892,5.85,True,persistent,no reversal; real price move (not a data error),1.41
+2006-07,ter_cal_nsa,0.07485,5.3,True,event,Alberta oil-boom house price surge,0.84
+2007-01,ter_cal_nsa,-0.07405,-5.79,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.64
+2007-02,ter_cal_nsa,0.08865,6.33,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.55
+2009-03,ter_cal_nsa,-0.05461,-4.34,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.35
+2013-03,ter_cal_nsa,0.06601,4.64,True,persistent,no reversal; real price move (not a data error),0.36
+2015-05,ter_cal_nsa,-0.09591,-7.42,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.43
+2015-06,ter_cal_nsa,0.08761,6.25,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.6
+2006-06,ter_cal_sa,0.05072,4.34,True,event,Alberta oil-boom house price surge,0.99
+2006-07,ter_cal_sa,0.06146,5.34,True,event,Alberta oil-boom house price surge,0.84
+2006-08,ter_cal_sa,0.05984,5.19,True,event,Alberta oil-boom house price surge,0.86
+2007-01,ter_cal_sa,-0.06546,-6.39,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.64
+2007-02,ter_cal_sa,0.09309,8.26,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.55
+2009-03,ter_cal_sa,-0.05726,-5.63,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.35
+2013-03,ter_cal_sa,0.07072,6.19,True,persistent,no reversal; real price move (not a data error),0.36
+2015-05,ter_cal_sa,-0.09763,-9.36,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.43
+2015-06,ter_cal_sa,0.08523,7.53,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.6
+2006-07,ter_edm_nsa,0.06692,5.21,True,event,Alberta oil-boom house price surge,1.21
+2006-09,ter_edm_nsa,0.05638,4.35,True,event,Alberta oil-boom house price surge,1.12
+2007-03,ter_edm_nsa,0.05718,4.41,True,event,Alberta oil-boom house price surge,0.7
+2017-04,ter_edm_nsa,0.0561,4.32,True,persistent,no reversal; real price move (not a data error),0.71
+2006-07,ter_edm_sa,0.05887,4.97,True,event,Alberta oil-boom house price surge,1.21
+2006-09,ter_edm_sa,0.05361,4.5,True,event,Alberta oil-boom house price surge,1.12
+2006-11,ter_edm_sa,0.05087,4.25,True,event,Alberta oil-boom house price surge,0.83
+2017-03,ter_edm_sa,-0.04618,-4.48,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.78
+2017-04,ter_edm_sa,0.05474,4.6,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.71
+1992-01,ter_wpg_nsa,0.04958,4.02,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.46
+1992-02,ter_wpg_nsa,-0.05133,-4.5,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.41
+2007-04,ter_wpg_nsa,0.0628,5.13,True,persistent,no reversal; real price move (not a data error),0.81
+2019-04,ter_wpg_nsa,-0.04647,-4.09,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.98
+2019-05,ter_wpg_nsa,0.0633,5.17,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.98
+2026-03,ter_wpg_nsa,0.07923,6.52,True,persistent,no reversal; real price move (not a data error),0.69
+1992-01,ter_wpg_sa,0.04301,4.43,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.46
+1992-02,ter_wpg_sa,-0.04388,-5.02,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.41
+2007-04,ter_wpg_sa,0.05765,6.02,True,persistent,no reversal; real price move (not a data error),0.81
+2018-04,ter_wpg_sa,-0.05189,-5.89,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.53
+2018-05,ter_wpg_sa,0.04101,4.21,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.78
+2019-04,ter_wpg_sa,-0.06002,-6.78,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.98
+2019-05,ter_wpg_sa,0.05924,6.2,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.98
+2026-03,ter_wpg_sa,0.0855,9.05,True,persistent,no reversal; real price move (not a data error),0.69
+2010-12,ter_ham_nsa,-0.08546,-4.85,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.58
+2010-12,ter_ham_sa,-0.07706,-5.58,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.58
+2011-01,ter_ham_sa,0.08298,5.29,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.51
+1999-02,ter_tor_nsa,-0.05898,-4.98,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.08
+2009-02,ter_tor_nsa,-0.05067,-4.33,True,event,Global financial crisis and rebound,0.28
+1999-02,ter_tor_sa,-0.04661,-6.13,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.08
+1999-07,ter_tor_sa,-0.03321,-4.56,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.18
+2006-11,ter_tor_sa,0.04028,4.08,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.72
+2009-02,ter_tor_sa,-0.03535,-4.81,True,event,Global financial crisis and rebound,0.28
+2017-08,ter_tor_sa,-0.03483,-4.75,True,event,Toronto 2017 peak and Ontario Fair Housing Plan,1.95
+2023-02,ter_tor_sa,-0.02854,-4.01,True,event,2022 rate-hike cycle,0.52
+1999-01,ter_ott_nsa,0.15046,10.47,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.05
+1999-02,ter_ott_nsa,-0.10289,-7.65,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.06
+2007-01,ter_ott_nsa,-0.05633,-4.32,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.42
+2007-02,ter_ott_nsa,0.0606,4.04,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.38
+1999-01,ter_ott_sa,0.14842,11.82,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.05
+1999-02,ter_ott_sa,-0.09895,-8.38,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.06
+1999-03,ter_ott_sa,0.05507,4.19,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.12
+2007-01,ter_ott_sa,-0.05813,-5.05,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.42
+2007-02,ter_ott_sa,0.07141,5.53,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.38
+1993-01,ter_mtl_sa,-0.03086,-4.09,False,spike-reversal,one-month spike reversed next/previous month: index noise,0.33
+2020-02,ter_mtl_sa,0.03733,4.03,True,event,COVID-19 crash and vaccine rally,0.76
+2023-10,ter_mtl_sa,0.0381,4.12,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.79
+2008-03,ter_qc_nsa,-0.10638,-5.49,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.59
+2008-04,ter_qc_nsa,0.13714,6.58,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.88
+2008-03,ter_qc_sa,-0.09401,-6.58,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.59
+2008-04,ter_qc_sa,0.13304,8.75,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.88
+2020-09,ter_qc_sa,0.0677,4.34,True,event,COVID-19 crash and vaccine rally,1.49
+2015-10,ter_hfx_nsa,-0.07396,-4.14,True,event,Oil price collapse,0.28
+2016-04,ter_hfx_nsa,0.10267,5.27,True,persistent,no reversal; real price move (not a data error),0.33
+2021-02,ter_hfx_nsa,0.08882,4.53,True,event,Pandemic housing boom,0.7
+2010-09,ter_hfx_sa,-0.06017,-4.04,True,spike-reversal,one-month spike reversed next/previous month: index noise,0.83
+2020-04,awe_can_all,0.06245,14.37,True,event,COVID-19 crash and vaccine rally,
+2020-05,awe_can_all,0.02015,4.26,True,event,COVID-19 crash and vaccine rally,
+2020-06,awe_can_all,-0.01629,-4.45,True,event,COVID-19 crash and vaccine rally,

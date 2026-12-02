@@ -22,3 +22,8 @@ python scripts/pull_data.py --skip-wrds  # public sources only
 ```
 
 The Teranet–National Bank index must be added by hand: see [data/teranet/README.md](data/teranet/README.md).
+
+## Run order
+
+1. `python scripts/clean_data.py`: cleans and aligns the raw files and builds returns. Writes `data/clean/` (see [data/README.md](data/README.md#cleaning)).
+2. Analysis (to come) reads only `data/clean/`.

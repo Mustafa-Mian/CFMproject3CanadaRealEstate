@@ -1,0 +1,102 @@
+step,dataset,series,n_obs_affected,action,note
+duplicates,wrds_index_monthly,all,0,none found,"key = gvkeyx, datadate"
+duplicates,wrds_etf_monthly,all,0,none found,"key = tic, datadate"
+missing,wrds_index_monthly,reit level,1,filled with XRE ETF price change,2013-06
+missing,wrds_index_monthly,reit dividends,4,linear interpolation,"2010-09, 2010-10, 2010-11, 2010-12"
+missing,wrds_index_monthly,reit dividends,15,left missing (before sample start),2002-10 to 2003-12
+duplicates,boc_rates,all,0,none found,"key = series_id, date"
+alignment,boc_rates,daily yields,24016,daily -> month-end (last obs) and monthly mean,
+alignment,boc_rates,mortgage5y,1456,weekly -> monthly mean,
+duplicates,statcan_cpi_monthly,all,0,none found,"key = geo, product, ref_date"
+duplicates,crea_mls_hpi_monthly,all,0,none found,"key = region, seasonal_adjustment, Date"
+duplicates,teranet,all,0,none found,key = month
+missing,teranet,smoothed SA index,1,0.00 treated as missing; smoothed columns not used,"Quebec City, 1990-06"
+duplicates,statcan_avg_weekly_earnings,all,0,none found,"key = GEO, NAICS, REF_DATE"
+quality,statcan_avg_weekly_earnings,all,34,kept; StatCan quality C (good) or D (acceptable),mostly mining sub-series
+duplicates,fred_wti_monthly,all,0,none found,key = date
+alignment,all,calendar,0,months with no source at all (reindexed),
+alignment,all,2026-11,1,dropped partial month after sample end,
+validation,wrds,tsx_tr vs xic_tr,261,correlation check,corr = 0.9971; mean gap = -0.005%/month
+validation,wrds,reit_tr vs xre_tr,261,correlation check,corr = 0.9976; mean gap = 0.054%/month
+missing,panel,tsx_tr,0,complete in common sample,
+missing,panel,reit_tr,0,complete in common sample,
+missing,panel,xre_tr,0,complete in common sample,
+missing,panel,xic_tr,0,complete in common sample,
+missing,panel,ter_c11_nsa,0,complete in common sample,
+missing,panel,ter_c11_sa,0,complete in common sample,
+missing,panel,crea_agg_nsa,0,complete in common sample,
+missing,panel,crea_agg_sa,0,complete in common sample,
+missing,panel,infl,0,complete in common sample,
+missing,panel,infl_xfe,0,complete in common sample,
+missing,panel,rf,0,complete in common sample,
+missing,panel,d_gc10y,0,complete in common sample,
+missing,panel,breakeven,0,complete in common sample,
+missing,panel,awe_can_all,1,missing in common sample,2026-10
+missing,panel,wti_ret,0,complete in common sample,
+outliers,panel,tsx_tr,4,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,reit_tr,5,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,xic_tr,3,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,xre_tr,5,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,wti_ret,5,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,crea_agg_nsa,4,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,crea_agg_sa,2,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,crea_cal_nsa,7,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,crea_cal_sa,11,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,crea_mtl_nsa,3,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,crea_mtl_sa,6,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,crea_tor_nsa,6,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,crea_tor_sa,6,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,crea_van_nsa,0,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,crea_van_sa,0,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_c11_nsa,1,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_c11_sa,1,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_vic_nsa,2,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_vic_sa,2,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_van_nsa,4,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_van_sa,3,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_cal_nsa,7,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_cal_sa,9,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_edm_nsa,4,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_edm_sa,5,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_wpg_nsa,6,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_wpg_sa,8,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_ham_nsa,1,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_ham_sa,2,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_tor_nsa,2,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_tor_sa,6,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_ott_nsa,4,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_ott_sa,5,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_mtl_nsa,0,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_mtl_sa,3,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_qc_nsa,2,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_qc_sa,3,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_hfx_nsa,3,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,ter_hfx_sa,1,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,infl,0,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,infl_xfe,0,flagged |robust z| > 4; kept (no data errors),
+outliers,panel,awe_can_all,3,flagged |robust z| > 4; kept (no data errors),
+winsorize,panel,tsx_tr,6,robustness copy tsx_tr_w clipped at p1/p99 of common sample,cut-offs -11.03% / 9.51%; 9 obs clipped over full history
+winsorize,panel,reit_tr,6,robustness copy reit_tr_w clipped at p1/p99 of common sample,cut-offs -10.29% / 9.76%; 7 obs clipped over full history
+winsorize,panel,xic_tr,6,robustness copy xic_tr_w clipped at p1/p99 of common sample,cut-offs -10.75% / 9.49%; 6 obs clipped over full history
+winsorize,panel,xre_tr,6,robustness copy xre_tr_w clipped at p1/p99 of common sample,cut-offs -9.54% / 9.88%; 7 obs clipped over full history
+winsorize,panel,ter_c11_nsa,6,robustness copy ter_c11_nsa_w clipped at p1/p99 of common sample,cut-offs -2.14% / 2.95%; 6 obs clipped over full history
+winsorize,panel,ter_c11_sa,6,robustness copy ter_c11_sa_w clipped at p1/p99 of common sample,cut-offs -1.37% / 2.17%; 6 obs clipped over full history
+winsorize,panel,crea_agg_nsa,6,robustness copy crea_agg_nsa_w clipped at p1/p99 of common sample,cut-offs -2.47% / 4.32%; 6 obs clipped over full history
+winsorize,panel,crea_agg_sa,6,robustness copy crea_agg_sa_w clipped at p1/p99 of common sample,cut-offs -2.13% / 3.00%; 6 obs clipped over full history
+winsorize,panel,wti_ret,6,robustness copy wti_ret_w clipped at p1/p99 of common sample,cut-offs -27.15% / 27.96%; 6 obs clipped over full history
+winsorize,panel,ter_vic_sa,6,robustness copy ter_vic_sa_w clipped at p1/p99 of common sample,cut-offs -4.58% / 4.50%; 8 obs clipped over full history
+winsorize,panel,ter_van_sa,6,robustness copy ter_van_sa_w clipped at p1/p99 of common sample,cut-offs -2.54% / 3.66%; 9 obs clipped over full history
+winsorize,panel,ter_cal_sa,6,robustness copy ter_cal_sa_w clipped at p1/p99 of common sample,cut-offs -4.47% / 6.52%; 6 obs clipped over full history
+winsorize,panel,ter_edm_sa,6,robustness copy ter_edm_sa_w clipped at p1/p99 of common sample,cut-offs -2.95% / 5.20%; 6 obs clipped over full history
+winsorize,panel,ter_wpg_sa,6,robustness copy ter_wpg_sa_w clipped at p1/p99 of common sample,cut-offs -3.07% / 4.77%; 7 obs clipped over full history
+winsorize,panel,ter_ham_sa,6,robustness copy ter_ham_sa_w clipped at p1/p99 of common sample,cut-offs -3.59% / 4.40%; 6 obs clipped over full history
+winsorize,panel,ter_tor_sa,6,robustness copy ter_tor_sa_w clipped at p1/p99 of common sample,cut-offs -2.84% / 3.17%; 10 obs clipped over full history
+winsorize,panel,ter_ott_sa,6,robustness copy ter_ott_sa_w clipped at p1/p99 of common sample,cut-offs -2.93% / 4.12%; 10 obs clipped over full history
+winsorize,panel,ter_mtl_sa,6,robustness copy ter_mtl_sa_w clipped at p1/p99 of common sample,cut-offs -2.00% / 3.45%; 10 obs clipped over full history
+winsorize,panel,ter_qc_sa,6,robustness copy ter_qc_sa_w clipped at p1/p99 of common sample,cut-offs -4.01% / 5.40%; 9 obs clipped over full history
+winsorize,panel,ter_hfx_sa,6,robustness copy ter_hfx_sa_w clipped at p1/p99 of common sample,cut-offs -5.33% / 5.98%; 6 obs clipped over full history
+duplicates,statcan_sfs,all,0,none found,"key = REF_DATE, GEO, Assets and debts, Age group, Statistics"
+missing,statcan_sfs,all,1620,"left missing (suppressed by StatCan: F too unreliable, x confidential)",0 of them at Canada level
+quality,statcan_sfs,all,3525,kept and flagged (status E: use with caution),
+duplicates,statcan_cmhc_rents,all,0,none found,"key = REF_DATE, GEO, Type of unit"
+missing,statcan_cmhc_rents,all,0,none missing,

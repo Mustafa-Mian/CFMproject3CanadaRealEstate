@@ -28,3 +28,59 @@ code, not here.
 - **Rent levels.** CMHC rents cover existing purpose-built rentals and run below what a new tenant pays; CPI rent also lags market rents. Both make renting look cheaper.
 - **SFS age groups.** The oldest group is "65 years and older", so 65–74 and 75+ cannot be separated. Some cells are suppressed (blank `VALUE` with a `STATUS` flag).
 - **City CPI.** Statistics Canada publishes "Rent" only for Canada and the provinces; cities have "Rented accommodation".
+
+## Cleaning
+
+`scripts/clean_data.py` reads the raw files above and writes `data/clean/`. Every step and the number
+of observations it touched is in `data/clean/cleaning_log.csv`; every flagged outlier is in
+`data/clean/outliers.csv`.
+
+**Common sample:** 2005-02 → 2026-10, 261 months. It starts at the first month with a lagged T-bill rate
+and CREA returns, and ends at the last full month in CPI, CREA and Teranet. Earlier Teranet/TSX/CPI
+history (from 1999) is kept in the files for sub-period checks. Rows have `in_sample = True` inside
+the window.
+
+| Step | What was found | What we did | Obs. affected |
+|---|---|---|---|
+| Duplicates | None on any file's natural key | Checked and dropped (none) | 0 |
+| Missing: REIT dividends | `dvpsxm` blank 2010-09 → 2010-12 | Linear interpolation (series is a smooth trailing dividend, 0.657 → 0.673). Without it those months become price-only returns, about 0.5%/month too low | 4 |
+| Missing: REIT dividends | Blank 2002-10 → 2003-12 | Left blank: before the sample | 15 |
+| Missing: REIT level | `prccm` blank 2013-06 | Filled with XRE's price change that month | 1 (affects 2 returns) |
+| Partial month | 2026-11 has no dividends; CPI/CREA/Teranet end 2026-10 | Dropped | 1 |
+| Missing: earnings | SEPH ends 2026-09 | Left blank for 2026-10 | 1 |
+| Teranet bad value | Québec City smoothed SA = 0.00 | Set missing; smoothed columns not used | 1 |
+| SFS suppressed cells | Status F/x at sub-national level | Left missing; status E kept and flagged (`use_with_caution`). Canada-level cells are all present | 1,620 missing; 3,525 flagged E |
+| Frequency | Daily BoC yields, weekly mortgage rate | Daily → month-end (and monthly mean `_avg`); weekly → monthly mean | 24,016 daily, 1,456 weekly |
+| Validation | Constructed index total returns vs ETFs | TSX vs XIC corr 0.997; REIT vs XRE corr 0.998 (gap 0.05%/month) | 261 |
+
+**Returns** (`monthly_returns.csv`, simple returns in decimals):
+`tsx_tr`, `reit_tr` = `(P_t + D_t)/P_{t-1} − 1`; `xic_tr`, `xre_tr` from Compustat `trt1m`;
+`ter_*`, `crea_*` = house-price index changes, price only (no rent), `_nsa` and `_sa`;
+`infl*` = CPI changes (NSA only: StatCan's SA CPI was not pulled); `*_yoy` = 12-month changes, free of
+seasonality; `rf` = last month's 3-month T-bill yield / 12 (known at the start of the month);
+`d_gc10y` = change in month-end 10-year yield; `breakeven` = long nominal − long RRB yield.
+For the monthly analysis, pair NSA house prices with NSA CPI, or use the `_yoy` columns (needed for
+earnings, which are only published SA).
+
+**Outliers.** Every monthly return is screened with a robust z-score,
+`|x − median| / (1.4826 × MAD) > 4`. In the common sample 134 months are flagged:
+
+| | Known event | Spike that reverses | Persistent move | Total |
+|---|---|---|---|---|
+| National / market series | 28 | 0 | 2 | 30 |
+| City series | 59 | 32 | 13 | 104 |
+
+All national and market flags are real events: GFC (2008-09/10), COVID (2020-03), the
+pandemic boom (2021–22) and the rate shock (2022). The city "spike that reverses" cases
+(e.g. Québec City 2008-03/04, Hamilton 2010-12/2011-01, Ottawa 2007-01/02) are one-month jumps that
+undo themselves, usually in months with far fewer Teranet sales pairs than normal. They are
+repeat-sales noise, not data-entry errors. No observation is deleted or changed.
+
+**Winsorizing.** Not applied to the main series. In a monthly time series of a few index returns,
+the extreme months are real (2008, 2020) and are the months that matter most for hedging,
+Sharpe ratios and correlation with equities. Winsorizing also biases the smoothing test: at
+1%/99% it cuts REIT volatility from 15.8% to 13.7% a year but barely changes Teranet C11 SA (2.74% →
+2.68%), which shrinks exactly the gap requirement 6 measures. Copies winsorized at the 1st/99th
+percentiles of the common sample (`*_w` columns, 6 obs. clipped per series in sample; cut-offs in
+`cleaning_log.csv`) are provided for the sensitivity analysis. They are most relevant for the noisy
+city-level Teranet indices.
